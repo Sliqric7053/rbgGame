@@ -7,7 +7,6 @@ function startGame() {
   targetColor = generateRandomHexColor();
   displayColor(targetColor);
   setupColorOptions();
-  updateScore(0); // Initial score
 }
 
 function generateRandomHexColor() {
@@ -50,7 +49,6 @@ function setupColorOptions() {
   options.forEach((option) => {
     const button = document.createElement("button");
     button.textContent = option;
-    button.style.backgroundColor = option;
     button.addEventListener("click", () => handleGuess(option));
     optionsContainer.appendChild(button);
   });
