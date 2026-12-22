@@ -1,14 +1,13 @@
-<!DOCTYPE html>
-<html>
-<head>
-  <title>RGB Game</title>
-  <link rel="stylesheet" type="text/css" href="style.css">
-</head>
-<body>
-  <h1>RGB Guessing Game</h1>
-  <div id="color-display"></div>
-  <div id="options-container"></div>
-  <p id="score-display">Score: 0</p>
-  <script src="script.js"></script>
-</body>
-</html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><title>Chroma</title><link rel="stylesheet" href="suite.css"><link rel="stylesheet" href="lab.css"></head>
+<body class="suite chroma"><main class="suite-shell">
+<header class="suite-header"><span class="brand"><span class="brand-glyph" aria-hidden="true">01</span> <span>PLAYGROUND<span class="brand-slash"> / </span>SPECTRUM</span></span><span class="suite-chip">LOCAL FIRST</span></header>
+<section class="hero"><p class="eyebrow">SPECTRUM SYSTEM / 01</p><h1>Chroma<span>.</span></h1><p>Read the color. Pick the hex. Build a streak.</p></section>
+<div class="workspace"><section class="suite-panel challenge" aria-labelledby="round-title"><div class="panel-top"><div><p class="eyebrow" id="round-number">Round 1</p><h2 id="round-title">Match the swatch</h2></div><output id="score-display" class="metric" aria-live="polite">Score: 0</output></div><div class="specimen"><div id="color-display" role="img" aria-label="Color swatch to match"></div><span class="specimen-label">SAMPLE / SRGB</span></div><div id="options-container" class="choice-grid" aria-label="Hex color choices"></div><p id="round-feedback" class="feedback" aria-live="polite">Choose the hex value for the displayed color.</p></section><aside><section class="suite-ai lab-ai" aria-labelledby="coach-title">
+<div class="eyebrow"><span class="signal" aria-hidden="true"></span> ON-DEVICE ASSIST</div>
+<h2 id="coach-title">Color coach</h2><p>Ask for one practice tip. It uses only this visit’s round and streak counts, never the active swatch.</p>
+<p id="ai-status" class="suite-status" role="status">Checking browser capability…</p>
+<div class="controls"><button type="button" class="suite-button suite-button--primary" id="ai-run">Get a practice tip</button><button type="button" class="suite-button" id="ai-cancel" hidden>Cancel</button></div>
+<div class="ai-result" id="ai-output" aria-live="polite" hidden></div></section></aside></div>
+<footer>PLAYGROUND <span aria-hidden="true">·</span> SPECTRUM / 01</footer>
+</main><script src="local-ai.js" defer></script><script src="coach-ui.js" defer></script><script src="script.js" defer></script></body></html>
