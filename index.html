@@ -6,8 +6,8 @@
 <div class="workspace"><section class="suite-panel challenge" aria-labelledby="round-title"><div class="panel-top"><div><p class="eyebrow" id="round-number">Round 1</p><h2 id="round-title">Match the swatch</h2></div><output id="score-display" class="metric" aria-live="polite">Score: 0</output></div><div class="specimen"><div id="color-display" role="img" aria-label="Color swatch to match"></div><span class="specimen-label">SAMPLE / SRGB</span></div><div id="options-container" class="choice-grid" aria-label="Hex color choices"></div><p id="round-feedback" class="feedback" aria-live="polite">Choose the hex value for the displayed color.</p></section><aside><section class="suite-ai lab-ai" aria-labelledby="coach-title">
 <div class="eyebrow"><span class="signal" aria-hidden="true"></span> ON-DEVICE ASSIST</div>
 <h2 id="coach-title">Color coach</h2><p>Ask for one practice tip. It uses only this visit’s round and streak counts, never the active swatch.</p>
-<p id="ai-status" class="suite-status" role="status">Checking browser capability…</p>
-<div class="controls"><button type="button" class="suite-button suite-button--primary" id="ai-run">Get a practice tip</button><button type="button" class="suite-button" id="ai-cancel" hidden>Cancel</button></div>
+<p id="ai-status" class="suite-status" role="status">Optional. Checking local AI may lead Chrome to prepare or download its model. The app works without it.</p>
+<div class="controls"><button type="button" class="suite-button suite-button--primary" id="ai-check" disabled>Check local AI</button><button type="button" class="suite-button suite-button--primary" id="ai-run" hidden disabled>Generate on device</button><button type="button" class="suite-button" id="ai-cancel" hidden>Cancel</button></div>
 <div class="ai-result" id="ai-output" aria-live="polite" hidden></div></section></aside></div>
 <footer>PLAYGROUND <span aria-hidden="true">·</span> SPECTRUM / 01</footer>
 </main><script src="local-ai.js" defer></script><script src="coach-ui.js" defer></script><script src="script.js" defer></script></body></html>
